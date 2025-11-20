@@ -1,2 +1,3 @@
 # WENDY-ESTEFANI
-Practica de laboratorio
+Practica ejecutada
+
